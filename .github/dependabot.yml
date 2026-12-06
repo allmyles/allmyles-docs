@@ -8,6 +8,9 @@
 # This file schedules the other updates: weekly, grouped per ecosystem, three
 # days after release; majors get their own pull request and wait for a person,
 # and so do minor updates of packages still on 0.x (breaking before 1.0).
+# On a staging repo the npm and pip updates are proposed against production
+# too; those merge only once staging runs the same version and their own
+# tests pass (the kit's hourly check, INF-448).
 # To hold a package back, list it under "dependabot_ignore" in
 # .claude/develop-config.json — that survives regeneration; an edit here does
 # not.
